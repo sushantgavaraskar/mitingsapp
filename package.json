@@ -1,0 +1,31 @@
+{
+  "name": "meeting-minutes-tracker",
+  "version": "0.1.0",
+  "description": "Meeting minutes & action item tracker - Express + Postgres + Redis + Whisper + Ollama",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "lint": "echo 'no linter configured'",
+    "prepare-db": "node scripts/prepare-db.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@xenova/transformers": "^2.15.1",
+    "bullmq": "^5.7.9",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "ioredis": "^5.4.2",
+    "multer": "^2.0.0",
+    "node-cron": "^3.0.3",
+    "pg": "^8.12.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
+
+
